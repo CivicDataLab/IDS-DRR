@@ -7,7 +7,7 @@
 
 The platform was initially built for Assam, India, as a 4-year pilot and has since been designed to be replicable for other regions.
 
-> 🌐 **Live platform:** [drr.open-contracting.in](https://drr.open-contracting.in)
+> 🌐 **Live platform:** [drr.civicdataspace.in](https://drr.civicdataspace.in)
 > 📖 **Full documentation:** [ids-drr.readthedocs.io](https://ids-drr.readthedocs.io/en/latest/)
 
 ---
